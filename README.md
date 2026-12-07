@@ -1,2 +1,2 @@
 # local-business-website-generator
-Generates free website for local small businesses.
+locabiz-webgen is a AI-assisted website generator that helps local businesses obtain professional websites without paying "professional" prices
